@@ -1,0 +1,337 @@
+[
+    {
+        "path": "404.html",
+        "type": "file",
+        "md5": "69ac40f2159ad8b5af3aea464dcd7b9d"
+    },
+    {
+        "path": "assets",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "assets/css",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/assets/css/editor.css",
+        "type": "file",
+        "md5": "4202808df745f2ac7ab250606fa0d272"
+    },
+    {
+        "path": "/assets/css/main.css",
+        "type": "file",
+        "md5": "4e1c6244455e2a19ec7b294b7b1c2331"
+    },
+    {
+        "path": "/assets/css/style.css",
+        "type": "file",
+        "md5": "a0ba884548820066dfadd8416036abba"
+    },
+    {
+        "path": "assets/dynamic",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "assets/js",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/assets/js/scripts.js",
+        "type": "file",
+        "md5": "c8f24385262425ace55bdac985c878df"
+    },
+    {
+        "path": "/assets/js/scripts.min.js",
+        "type": "file",
+        "md5": "dafec4f87fead6718cb125f0b0fc8441"
+    },
+    {
+        "path": "/assets/js/svg-fix.js",
+        "type": "file",
+        "md5": "9b7d020c55e2b4f77ab40c97f88f9ff4"
+    },
+    {
+        "path": "/assets/js/svg-map.js",
+        "type": "file",
+        "md5": "ff4392540fcf4c3d3f5e03806e112816"
+    },
+    {
+        "path": "assets/svg",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/assets/svg/svg-map.svg",
+        "type": "file",
+        "md5": "cf04dfd5c3cc64e0be44692fe7d976a6"
+    },
+    {
+        "path": "authors",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "authors/nefer-sety",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/authors/nefer-sety/index.html",
+        "type": "file",
+        "md5": "40162e54a29b6b1973fdf4965e35db7a"
+    },
+    {
+        "path": "authors/nefer-sety/page",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "authors/nefer-sety/page/2",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/authors/nefer-sety/page/2/index.html",
+        "type": "file",
+        "md5": "07a81e7f3563309cc5d17f6ccf5bad18"
+    },
+    {
+        "path": "authors/nefer-sety/page/3",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/authors/nefer-sety/page/3/index.html",
+        "type": "file",
+        "md5": "23c36a0e289ee01acd5cc05c01973d54"
+    },
+    {
+        "path": "discover-the-best-online-furniture-website-for-your-dream-home",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/discover-the-best-online-furniture-website-for-your-dream-home/index.html",
+        "type": "file",
+        "md5": "106c43860350df98f156e3d0927cb6a7"
+    },
+    {
+        "path": "elevate-your-bedroom-aesthetic-discover-the-charm-of-victorian-dressers-and-nightstands",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/elevate-your-bedroom-aesthetic-discover-the-charm-of-victorian-dressers-and-nightstands/index.html",
+        "type": "file",
+        "md5": "e94fc104a2d59a7df05dfc19676114c5"
+    },
+    {
+        "path": "elevate-your-space-choosing-high-end-furniture-for-a-luxurious-home",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/elevate-your-space-choosing-high-end-furniture-for-a-luxurious-home/index.html",
+        "type": "file",
+        "md5": "182b4d2c3d608936342851577ba96ab9"
+    },
+    {
+        "path": "enhance-your-home-decor-with-victorian-accent-chairs-a-timeless-elegance",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/enhance-your-home-decor-with-victorian-accent-chairs-a-timeless-elegance/index.html",
+        "type": "file",
+        "md5": "ed03087639f6824fe71348819bee2fde"
+    },
+    {
+        "path": "exploring-the-homelegance-furniture-catalog-stylish-solutions-for-modern-living",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/exploring-the-homelegance-furniture-catalog-stylish-solutions-for-modern-living/index.html",
+        "type": "file",
+        "md5": "7b782896a96f01db1e55cf407de80f90"
+    },
+    {
+        "path": "exploring-the-latest-trends-in-the-foa-furniture-catalog-for-your-home-makeover",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/exploring-the-latest-trends-in-the-foa-furniture-catalog-for-your-home-makeover/index.html",
+        "type": "file",
+        "md5": "8fc31c9f33478036b1fff00f3a1d7418"
+    },
+    {
+        "path": "feed.json",
+        "type": "file",
+        "md5": "71ad2f8e78c9dbcb27e51b26a07e4145"
+    },
+    {
+        "path": "feed.xml",
+        "type": "file",
+        "md5": "78f2f8b924f283aca8be4b9a4ca022a2"
+    },
+    {
+        "path": "index.html",
+        "type": "file",
+        "md5": "c6b9786e730fa4a8afbe7d2ba5bebd4c"
+    },
+    {
+        "path": "media",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "media/website",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/website/Mobilia-Cleopatra-Logo.webp",
+        "type": "file",
+        "md5": "d15ae83c31afefc4dce17b169693afaf"
+    },
+    {
+        "path": "media/website/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/website/responsive/Mobilia-Cleopatra-Logo-2xl.webp",
+        "type": "file",
+        "md5": "d816588c2ba74f58e7c8fec3996b3c22"
+    },
+    {
+        "path": "/media/website/responsive/Mobilia-Cleopatra-Logo-lg.webp",
+        "type": "file",
+        "md5": "d816588c2ba74f58e7c8fec3996b3c22"
+    },
+    {
+        "path": "/media/website/responsive/Mobilia-Cleopatra-Logo-md.webp",
+        "type": "file",
+        "md5": "d816588c2ba74f58e7c8fec3996b3c22"
+    },
+    {
+        "path": "/media/website/responsive/Mobilia-Cleopatra-Logo-sm.webp",
+        "type": "file",
+        "md5": "d816588c2ba74f58e7c8fec3996b3c22"
+    },
+    {
+        "path": "/media/website/responsive/Mobilia-Cleopatra-Logo-xl.webp",
+        "type": "file",
+        "md5": "d816588c2ba74f58e7c8fec3996b3c22"
+    },
+    {
+        "path": "/media/website/responsive/Mobilia-Cleopatra-Logo-xs.webp",
+        "type": "file",
+        "md5": "d816588c2ba74f58e7c8fec3996b3c22"
+    },
+    {
+        "path": "page",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "page/2",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/page/2/index.html",
+        "type": "file",
+        "md5": "aa106f02b5c86615ca34c945066bd078"
+    },
+    {
+        "path": "page/3",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/page/3/index.html",
+        "type": "file",
+        "md5": "e1d69fe2ca9663d3ff6868a8f43f8b53"
+    },
+    {
+        "path": "robots.txt",
+        "type": "file",
+        "md5": "3e7ac9c6352dbb853684a05666fd9a21"
+    },
+    {
+        "path": "sitemap.xml",
+        "type": "file",
+        "md5": "f4af513605942714e50ccc6035740615"
+    },
+    {
+        "path": "sitemap.xsl",
+        "type": "file",
+        "md5": "03c2f9a7fdcc46ff05c435907614a0b8"
+    },
+    {
+        "path": "tags",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/tags/index.html",
+        "type": "file",
+        "md5": "c281a0f6bd908844e6bd12e44d9e8511"
+    },
+    {
+        "path": "the-timeless-elegance-of-victorian-dining-sets-a-guide-to-classic-style",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/the-timeless-elegance-of-victorian-dining-sets-a-guide-to-classic-style/index.html",
+        "type": "file",
+        "md5": "970fece02be80124e641ea239832ba5d"
+    },
+    {
+        "path": "timeless-elegance-the-allure-of-victorian-coffee-tables-in-modern-homes",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/timeless-elegance-the-allure-of-victorian-coffee-tables-in-modern-homes/index.html",
+        "type": "file",
+        "md5": "8ee98fe74f18f9a2b28e852046732d7e"
+    },
+    {
+        "path": "top-tips-for-buying-luxury-furniture-online-in-the-usa",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/top-tips-for-buying-luxury-furniture-online-in-the-usa/index.html",
+        "type": "file",
+        "md5": "6bc7968ec5281287e26a7433f56fc845"
+    },
+    {
+        "path": "victorian-sofas-and-loveseats-a-touch-of-timeless-elegance",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/victorian-sofas-and-loveseats-a-touch-of-timeless-elegance/index.html",
+        "type": "file",
+        "md5": "8a813ef556ceb43b13e74c794a7f52e5"
+    },
+    {
+        "path": "why-luxury-furniture-is-expensive-what-really-determines-high-end-furniture-pricing",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/why-luxury-furniture-is-expensive-what-really-determines-high-end-furniture-pricing/index.html",
+        "type": "file",
+        "md5": "e9d3a12193322f2d25942e12f8695376"
+    }
+]
